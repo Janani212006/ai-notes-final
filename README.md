@@ -4,7 +4,7 @@ An AI-powered web application that summarizes PDF notes using Natural Language P
 
 Built using Python, Streamlit, and Hugging Face Transformers.
 
- #Live App
+ #Live Demo :
 
 https://ai-notes-final-xxmbtadssn9n2eozcbked9.streamlit.app/
 
